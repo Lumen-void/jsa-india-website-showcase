@@ -1,0 +1,16 @@
+.DS_Store
+.env
+*.sql
+*.sqlite
+*.db
+*.php
+config*
+storage/
+uploads/
+logs/
+node_modules/
+vendor/
+build/
+dist/
+.next/
+.dart_tool/
