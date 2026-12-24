@@ -1,40 +1,53 @@
-# JSA India Website
+# JSA India — Corporate Website Showcase
 
-Corporate website with regulatory updates, case studies, inquiry flow, and admin-managed content
+**Corporate website · PHP / JSON project · Public static showcase**
 
-## Overview
+[Open the live showcase](https://lumen-void.github.io/jsa-india-website-showcase/) · [Explore the project portfolio](https://github.com/Lumen-void/projects)
 
-A corporate website for JSA India with content pages, regulatory update feeds, case studies, inquiry handling, and admin-maintained JSON content.
+## Project overview
 
-## Stack
+A corporate web experience designed to present services, regulatory updates and case studies, with an inquiry flow and a content-management workflow. The public repository is a **sanitized, static representation** of the original PHP-based work, not a copy of its production backend.
 
-- Core PHP
-- JSON content
-- Admin pages
-- Static assets
+## What it demonstrates
 
-## Showcase Features
+| Area | Project contribution |
+| --- | --- |
+| Website implementation | Responsive page structures and content sections |
+| Information architecture | Service, regulatory update and case-study navigation |
+| Frontend | Design-to-code implementation, structured UI and static assets |
+| Content workflows | Admin-managed JSON content and inquiry handling in the original project |
 
-- Regulatory updates section
-- Case studies content surface
-- Inquiry endpoint
-- Admin content management
+## Technology
 
-## Deployment Direction
+- **Original project:** Core PHP, JSON content and shared website/admin components.
+- **Public showcase:** HTML and CSS, hosted on GitHub Pages.
 
-PHP shared hosting or static hosting after converting admin/runtime flows.
+## Explore or run the public showcase
 
-## Sanitized Publishing Notes
+No database, Composer dependencies or backend credentials are necessary for this static snapshot.
 
-This public repository is a sanitized showcase package. It does not include:
+```bash
+git clone https://github.com/Lumen-void/jsa-india-website-showcase.git
+cd jsa-india-website-showcase
+python3 -m http.server 8000 --bind 127.0.0.1
+```
 
-- database tables, columns, or real records
-- environment files or credentials
-- private admin data
-- logs, uploads, browser profiles, or local storage
-- logo/source brand assets that should remain private
-- secured implementation details
+Open [http://localhost:8000](http://localhost:8000) to view the local showcase.
 
-Local project path used for classification only:
+## Repository structure
 
-`/Applications/XAMPP/xamppfiles/htdocs/jsaindia`
+```text
+index.html    Static project showcase
+styles.css    Showcase presentation and layout
+README.md     Project documentation
+```
+
+## Scope and privacy
+
+- The published material documents the project and its design; it is not a live regulatory service or production admin system.
+- Private records, original database structures, credentials, uploads, secured implementations and restricted brand assets are intentionally excluded.
+- No deployment or operational access to the original corporate website is provided by this repository.
+
+---
+
+[Developer profile](https://github.com/deepshadeX)
