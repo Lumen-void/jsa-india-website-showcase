@@ -8,6 +8,14 @@
 
 A corporate web experience designed to present services, regulatory updates and case studies, with an inquiry flow and a content-management workflow. The public repository is a **sanitized, static representation** of the original PHP-based work, not a copy of its production backend.
 
+## Visual walkthrough
+
+[![JSA India public sanitized portfolio showcase](case-studies/media/showcase.png)](https://lumen-void.github.io/jsa-india-website-showcase/)
+
+*Actual capture of the public sanitized project page, not the original production website.*
+
+[Detailed corporate website case study](case-studies/overview.md)
+
 ## What it demonstrates
 
 | Area | Project contribution |
